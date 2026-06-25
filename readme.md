@@ -1,39 +1,66 @@
-# TP 3 : Projet 1 - starship
+# Jeu JavaScript - Attrapez les œufs
 
-## Mise en place du TP
+Projet universitaire réalisé dans le cadre de ma formation en informatique.
 
-  Cette mise en place est similaire à celle du TP précédent. Le dossier `tp3` contient une structure telle que celle décrite dans ce [document](https://www.fil.univ-lille.fr/~routier/enseignement/licence/js-s4/html/template-app.html).  
-  
-  1. Dans le dossier `tp3/` exécutez
-```bash  	  
-tp3$  npm install
-```  
-  2. Exécutez la commande `npm run build` pour créer le dossier `./dist/` et construire un premier *bundle*
-  3. Vous pouvez ouvrir le fichier `dist/index.html`, pour vérifier que tout s'est bien déroulé en consultant la console (<kbd>Ctrl Shift K</kbd>) dans laquelle vous devez lire le message `le bundle a été généré`.  
+Le but du jeu est de déplacer un panier dans une zone de jeu afin d'attraper des œufs tout en évitant les fusées. Chaque œuf attrapé rapporte des points et chaque collision avec une fusée fait perdre des points et une vie.
 
-  >  Attention, le résultat <strong>ne se consulte pas</strong> avec le fichier `src/index.html` : vous devez faire vos modifications et votre travail dans le dossier `src/` **mais le résultat du travail est observé dans le dossier `dist/`**.
+## Démo en ligne
 
-  4.	Pendant le TP vous devrez compléter ou créer les modules JavaScript demandés.  
-    Comme dans le TP précédent, profitez des facilités offertes par Webpack pendant la phase de développement pour construire le bundle et visualiser les résultats "à chaud" en démarrant le serveur de développement :Après chaque modification, il faut générer le <q>nouveau</q> <i>bundle</i>, toujours à l'aide de la commande <code>npm run build</code> et c'est le fichier **`dist`**`/index.html` qu'il faut consulter pour avoir le résultat
+https://christianmahi.github.io/Jeu-React/
+
+## Fonctionnalités
+
+* Déplacement du panier avec les touches du clavier
+* Apparition automatique des œufs
+* Apparition automatique des fusées
+* Gestion des collisions entre les objets
+* Calcul du score
+* Système de vies
+* Arrêt de la partie en cas de défaite
+* Affichage du jeu dans un canvas HTML
+
+## Technologies utilisées
+
+* JavaScript
+* HTML
+* CSS
+* Canvas
+* Webpack
+* GitHub Pages
+
+## Objectif du projet
+
+Ce projet m'a permis de travailler la programmation orientée objet en JavaScript avec plusieurs classes comme `Game`, `Mobile`, `Basket`, `Egg` et `Rocket`.
+
+J'ai aussi travaillé la gestion des événements clavier, l'animation avec `requestAnimationFrame`, les collisions entre objets et l'organisation d'un projet JavaScript avec Webpack.
+
+## Lancer le projet en local
+
+Cloner le projet :
 
 ```bash
-tp3$  npm run dev-server
+git clone https://github.com/christianmahi/Jeu-React.git
+cd Jeu-React
 ```
 
-  **C'est la solution que l'on vous conseille d'adopter.**
+Installer les dépendances :
 
-  5. N'oubliez pas d'exécuter la commande <code>npm run build</code> après l'arrêt du serveur de développement pour mettre à jour le dossier `dist/`.
+```bash
+npm install
+```
 
-> NB : le dossier `dist/` ne sera pas mis sur le dépôt car il peut être regénéré à partir des sources.
+Lancer le serveur de développement :
 
-## Votre travail
+```bash
+npm run dev-server
+```
 
-### installation
-se placer dans le dossier du 'tp3' et taper ``` npm install ```   pour l'installation des dependances
+Créer la version de production :
 
-### generer les bundle
-pour generer les bundle la commande est  ``` npm run build ``` et les bundle generer se trouve dans le dossier dist/
+```bash
+npm run build
+```
 
-### execution du projet 
-pour faire l'execution du projet avec le serveur apres avoir fait ``` npm install ``` et ``` npm run build ``` faire la commande ``` npm run dev-server ``` et sans serveur apres avoir lancer ``` npm run build ``` ouvrir le fichier dist/index.html
+## Auteur
 
+Mahi-Mezack Desire Christian
